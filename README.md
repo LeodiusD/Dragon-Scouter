@@ -1,3 +1,3 @@
 # dragon_scouter
 
-A new Flutter project.
+Ejecutable de Linux en la carpeta "build/linux/x64/release/bundle"
