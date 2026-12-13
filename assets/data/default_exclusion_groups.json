@@ -1,0 +1,338 @@
+
+[
+  {
+    "id": "goku_transformaciones",
+    "name": "Transformaciones de Goku",
+    "description": "Formas que comparten la casilla de Goku",
+    "characterIds": [
+      "goku_01",
+      "goku_02_super_saiyan",
+      "goku_03_super_saiyan_2",
+      "goku_04_super_saiyan_3",
+      "gogeta_01_super_saiyan",
+      "vegito_01",
+      "vegito_02_super_saiyan"
+    ]
+  },
+  {
+    "id": "vegeta_transformaciones",
+    "name": "Transformaciones de Vegeta",
+    "description": "Formas que comparten la casilla de Vegeta",
+    "characterIds": [
+      "vegeta_01",
+      "vegeta_02_super_saiyan",
+      "vegeta_03_super_vegeta"
+    ]
+  },
+  {
+    "id": "vegeta_second_form_transformaciones",
+    "name": "Transformaciones de Vegeta (segunda forma)",
+    "description": "Formas que comparten la casilla de Vegeta (segunda forma)",
+    "characterIds": [
+      "vegeta_second_form_01",
+      "vegeta_second_form_02_super_saiyan",
+      "vegeta_second_form_03_super_saiyan_2",
+      "gogeta_01_super_saiyan",
+      "vegito_01",
+      "vegito_02_super_saiyan"
+    ]
+  },
+  {
+    "id": "baby_transformaciones",
+    "name": "Transformaciones de Baby",
+    "description": "Formas que comparten la casilla de Baby",
+    "characterIds": [
+      "baby_01_vegeta",
+      "baby_02_super_baby_1",
+      "baby_03_super_baby_2",
+      "baby_04_great_ape"
+    ]
+  },
+  {
+    "id": "vegeta_scouter_transformaciones",
+    "name": "Transformaciones de Vegeta (explorador)",
+    "description": "Formas que comparten la casilla de Vegeta con explorador",
+    "characterIds": [
+      "vegeta_scouter_01",
+      "vegeta_scouter_02_great_ape"
+    ]
+  },
+  {
+    "id": "nappa_transformaciones",
+    "name": "Transformaciones de Nappa",
+    "description": "Formas que comparten la casilla de Nappa",
+    "characterIds": [
+      "nappa_01",
+      "nappa_02_great_ape"
+    ]
+  },
+  {
+    "id": "raditz_transformaciones",
+    "name": "Transformaciones de Raditz",
+    "description": "Formas que comparten la casilla de Raditz",
+    "characterIds": [
+      "raditz_01",
+      "raditz_02_great_ape"
+    ]
+  },
+  {
+    "id": "bardock_transformaciones",
+    "name": "Transformaciones de Bardock",
+    "description": "Formas que comparten la casilla de Bardock",
+    "characterIds": [
+      "bardock_01",
+      "bardock_02_great_ape"
+    ]
+  },
+  {
+    "id": "turles_transformaciones",
+    "name": "Transformaciones de Turles",
+    "description": "Formas que comparten la casilla de Turles",
+    "characterIds": [
+      "turles_01",
+      "turles_02_great_ape"
+    ]
+  },
+  {
+    "id": "kid_goku_transformaciones",
+    "name": "Transformaciones de Goku niño",
+    "description": "Formas que comparten la casilla de Goku niño",
+    "characterIds": [
+      "kid_goku_01",
+      "kid_goku_02_great_ape"
+    ]
+  },
+  {
+    "id": "teen_gohan_transformaciones",
+    "name": "Transformaciones de Gohan adolescente",
+    "description": "Formas que comparten la casilla de Gohan adolescente",
+    "characterIds": [
+      "teen_gohan_01",
+      "teen_gohan_02_super_saiyan",
+      "teen_gohan_03_super_saiyan_2"
+    ]
+  },
+  {
+    "id": "gohan_transformaciones",
+    "name": "Transformaciones de Gohan",
+    "description": "Formas que comparten la casilla de Gohan",
+    "characterIds": [
+      "gohan_01",
+      "gohan_02_super_saiyan",
+      "gohan_03_super_saiyan_2",
+      "gohan_04_great_saiyaman"
+    ]
+  },
+  {
+    "id": "trunks_transformaciones",
+    "name": "Transformaciones de Trunks",
+    "description": "Formas que comparten la casilla de Trunks",
+    "characterIds": [
+      "trunks_01",
+      "trunks_02_super_saiyan",
+      "trunks_03_super_trunks"
+    ]
+  },
+  {
+    "id": "trunks_sword_transformaciones",
+    "name": "Transformaciones de Trunks con espada",
+    "description": "Formas que comparten la casilla de Trunks con espada",
+    "characterIds": [
+      "trunks_sword_01",
+      "trunks_sword_02_super_saiyan"
+    ]
+  },
+  {
+    "id": "frieza_transformaciones",
+    "name": "Transformaciones de Freezer",
+    "description": "Formas que comparten la casilla de Freezer",
+    "characterIds": [
+      "frieza_1st_form",
+      "frieza_2nd_form",
+      "frieza_3rd_form",
+      "frieza_final_form",
+      "frieza_full_power"
+    ]
+  },
+  {
+    "id": "zarbon_transformaciones",
+    "name": "Transformaciones de Zarbon",
+    "description": "Formas que comparten la casilla de Zarbon",
+    "characterIds": [
+      "zarbon_01",
+      "zarbon_02_post_transformation"
+    ]
+  },
+  {
+    "id": "cooler_transformaciones",
+    "name": "Transformaciones de Cooler",
+    "description": "Formas que comparten la casilla de Cooler",
+    "characterIds": [
+      "cooler_01",
+      "cooler_02_final_form"
+    ]
+  },
+  {
+    "id": "cell_transformaciones",
+    "name": "Transformaciones de Célula",
+    "description": "Formas que comparten la casilla de Célula",
+    "characterIds": [
+      "cell_1st_form",
+      "cell_2nd_form",
+      "cell_perfect_form",
+      "cell_perfect"
+    ]
+  },
+  {
+    "id": "super_buu_transformaciones",
+    "name": "Transformaciones de Super Buu",
+    "description": "Formas que comparten la casilla de Super Buu",
+    "characterIds": [
+      "super_buu_01",
+      "super_buu_02_gotenks_absorbed",
+      "super_buu_03_gohan_absorbed"
+    ]
+  },
+  {
+    "id": "garlic_jr_transformaciones",
+    "name": "Transformaciones de Garlic Jr.",
+    "description": "Formas que comparten la casilla de Garlic Jr.",
+    "characterIds": [
+      "garlic_jr_01",
+      "garlic_jr_02_super"
+    ]
+  },
+  {
+    "id": "slug_transformaciones",
+    "name": "Transformaciones de Slug",
+    "description": "Formas que comparten la casilla de Slug",
+    "characterIds": [
+      "slug_01",
+      "slug_02_giant"
+    ]
+  },
+  {
+    "id": "broly_transformaciones",
+    "name": "Transformaciones de Broly",
+    "description": "Formas que comparten la casilla de Broly",
+    "characterIds": [
+      "broly_01",
+      "broly_02_super_saiyan",
+      "broly_03_legendary_super_saiyan"
+    ]
+  },
+  {
+    "id": "bojack_transformaciones",
+    "name": "Transformaciones de Bojack",
+    "description": "Formas que comparten la casilla de Bojack",
+    "characterIds": [
+      "bojack_01",
+      "bojack_02_full_power"
+    ]
+  },
+  {
+    "id": "janemba_transformaciones",
+    "name": "Transformaciones de Janemba",
+    "description": "Formas que comparten la casilla de Janemba",
+    "characterIds": [
+      "janemba_01",
+      "janemba_02_final_form"
+    ]
+  },
+  {
+    "id": "shenron_transformaciones",
+    "name": "Transformaciones de Shenron",
+    "description": "Formas que comparten la casilla de Shenron",
+    "characterIds": [
+      "syn_shenron_01",
+      "syn_shenron_02_omega"
+    ]
+  },
+  {
+    "id": "roshi_transformaciones",
+    "name": "Transformaciones de Mutenroshi",
+    "description": "Formas que comparten la casilla de Mutenroshi",
+    "characterIds": [
+      "master_roshi_01",
+      "master_roshi_02_max_power"
+    ]
+  },
+  {
+    "id": "videl_transformaciones",
+    "name": "Transformaciones de Videl",
+    "description": "Formas que comparten la casilla de Videl",
+    "characterIds": [
+      "videl_01",
+      "videl_02_great_saiyaman_2"
+    ]
+  },
+  {
+    "id": "supreme_kai_transformaciones",
+    "name": "Transformaciones de Kaio Shin",
+    "description": "Formas que comparten la casilla de Kaio Shin",
+    "characterIds": [
+      "supreme_kai_01",
+      "supreme_kai_02_kibitoshin"
+    ]
+  },
+  {
+    "id": "goten_transformaciones",
+    "name": "Transformaciones de Goten",
+    "description": "Formas que comparten la casilla de Goten",
+    "characterIds": [
+      "goten_01",
+      "goten_02_super_saiyan",
+      "gotenks_01",
+      "gotenks_02_super_saiyan",
+      "gotenks_03_super_saiyan_3"
+    ]
+  },
+  {
+    "id": "kid_trunks_transformaciones",
+    "name": "Transformaciones de Trunks niño",
+    "description": "Formas que comparten la casilla de Trunks niño",
+    "characterIds": [
+      "kid_trunks_01",
+      "kid_trunks_02_super_saiyan",
+      "gotenks_01",
+      "gotenks_02_super_saiyan",
+      "gotenks_03_super_saiyan_3"
+    ]
+  },
+  {
+    "id": "pilaf_machine_transformaciones",
+    "name": "Transformaciones de la máquina de Pilaf",
+    "description": "Formas que comparten la casilla de la máquina de Pilaf",
+    "characterIds": [
+      "pilaf_machine_01",
+      "pilaf_machine_02_combined_form"
+    ]
+  },
+  {
+    "id": "androide_13",
+    "name": "Transformaciones del Androide nº13",
+    "description": "Formas que comparten la casilla del Androide nº13",
+    "characterIds": [
+      "android_13_01",
+      "android_13_02_fusion"
+    ]
+  },
+  {
+    "id": "goku_ssj4_fusion",
+    "name": "Goku SSJ4 y Gogeta SSJ4",
+    "description": "Gogeta SSJ4 comparte casilla con Goku SSJ4",
+    "characterIds": [
+      "goku_05_super_saiyan_4",
+      "gogeta_02_super_saiyan_4"
+    ]
+  },
+  {
+    "id": "vegeta_ssj4_fusion",
+    "name": "Vegeta SSJ4 y Gogeta SSJ4",
+    "description": "Gogeta SSJ4 comparte casilla con Vegeta SSJ4",
+    "characterIds": [
+      "vegeta_second_form_05_super_saiyan_4",
+      "gogeta_02_super_saiyan_4"
+    ]
+  }
+]

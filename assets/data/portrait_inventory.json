@@ -1,0 +1,677 @@
+[
+  {
+    "id": "android_13_01",
+    "name": "Androide nº13",
+    "imagePath": "assets/characters/Android 13 01.png"
+  },
+  {
+    "id": "android_13_02_fusion",
+    "name": "Androide nº13 (Fusión)",
+    "imagePath": "assets/characters/Android 13 02 (Fusion).png"
+  },
+  {
+    "id": "android_16",
+    "name": "Androide nº16",
+    "imagePath": "assets/characters/Android 16.png"
+  },
+  {
+    "id": "android_17",
+    "name": "Androide nº17",
+    "imagePath": "assets/characters/Android 17.png"
+  },
+  {
+    "id": "android_18",
+    "name": "Androide nº18",
+    "imagePath": "assets/characters/Android 18.png"
+  },
+  {
+    "id": "android_19",
+    "name": "Androide nº19",
+    "imagePath": "assets/characters/Android 19.png"
+  },
+  {
+    "id": "appule",
+    "name": "Appule",
+    "imagePath": "assets/characters/Appule.png"
+  },
+  {
+    "id": "baby_01_vegeta",
+    "name": "Baby Vegeta",
+    "imagePath": "assets/characters/Baby 01 (Vegeta).png"
+  },
+  {
+    "id": "baby_02_super_baby_1",
+    "name": "Súper Baby 1",
+    "imagePath": "assets/characters/Baby 02 (Super Baby 1).png"
+  },
+  {
+    "id": "baby_03_super_baby_2",
+    "name": "Súper Baby 2",
+    "imagePath": "assets/characters/Baby 03 (Super Baby 2).png"
+  },
+  {
+    "id": "baby_04_great_ape",
+    "name": "Gran mono Baby",
+    "imagePath": "assets/characters/Baby 04 (Great Ape).png"
+  },
+  {
+    "id": "bardock_01",
+    "name": "Bardock",
+    "imagePath": "assets/characters/Bardock 01.png"
+  },
+  {
+    "id": "bardock_02_great_ape",
+    "name": "Gran mono Bardock",
+    "imagePath": "assets/characters/Bardock 02 (Great Ape).png"
+  },
+  {
+    "id": "bojack_01",
+    "name": "Bojack",
+    "imagePath": "assets/characters/Bojack 01.png"
+  },
+  {
+    "id": "bojack_02_full_power",
+    "name": "Bojack (100% de poder)",
+    "imagePath": "assets/characters/Bojack 02 (Full Power).png"
+  },
+  {
+    "id": "broly_01",
+    "name": "Broly",
+    "imagePath": "assets/characters/Broly 01.png"
+  },
+  {
+    "id": "broly_02_super_saiyan",
+    "name": "Broly (Super Saiyan)",
+    "imagePath": "assets/characters/Broly 02 (Super Saiyan).png"
+  },
+  {
+    "id": "broly_03_legendary_super_saiyan",
+    "name": "Broly (Super Saiyan Legendario)",
+    "imagePath": "assets/characters/Broly 03 (Legendary Super Saiyan).png"
+  },
+  {
+    "id": "burter",
+    "name": "Burter",
+    "imagePath": "assets/characters/Burter.png"
+  },
+  {
+    "id": "captain_ginyu",
+    "name": "Captain Ginyu",
+    "imagePath": "assets/characters/Captain Ginyu.png"
+  },
+  {
+    "id": "cell_1st_form",
+    "name": "Celula (1ª forma)",
+    "imagePath": "assets/characters/Cell (1st form).png"
+  },
+  {
+    "id": "cell_2nd_form",
+    "name": "Celula (2ª forma)",
+    "imagePath": "assets/characters/Cell (2nd form).png"
+  },
+  {
+    "id": "cell_perfect_form",
+    "name": "Celula (Forma perfecta)",
+    "imagePath": "assets/characters/Cell (Perfect Form).png"
+  },
+  {
+    "id": "cell_perfect",
+    "name": "Celula (Perfecto)",
+    "imagePath": "assets/characters/Cell (Perfect).png"
+  },
+  {
+    "id": "cell_jr",
+    "name": "Celula Jr",
+    "imagePath": "assets/characters/Cell Jr.png"
+  },
+  {
+    "id": "chiaotzu",
+    "name": "Chiaotzu",
+    "imagePath": "assets/characters/Chiaotzu.png"
+  },
+  {
+    "id": "cooler_01",
+    "name": "Cooler",
+    "imagePath": "assets/characters/Cooler 01.png"
+  },
+  {
+    "id": "cooler_02_final_form",
+    "name": "Cooler (Forma final)",
+    "imagePath": "assets/characters/Cooler 02 (Final Form).png"
+  },
+  {
+    "id": "cui",
+    "name": "Cui",
+    "imagePath": "assets/characters/Cui.png"
+  },
+  {
+    "id": "cyborg_tao",
+    "name": "Tao Cyborg",
+    "imagePath": "assets/characters/Cyborg Tao.png"
+  },
+  {
+    "id": "demon_king_dabura",
+    "name": "Rey Demonio Dabura",
+    "imagePath": "assets/characters/Demon King Dabura.png"
+  },
+  {
+    "id": "demon_king_piccolo",
+    "name": "Rey Demonio Piccolo",
+    "imagePath": "assets/characters/Demon King Piccolo.png"
+  },
+  {
+    "id": "dodoria",
+    "name": "Dodoria",
+    "imagePath": "assets/characters/Dodoria.png"
+  },
+  {
+    "id": "dr_gero",
+    "name": "Dr. Gero",
+    "imagePath": "assets/characters/Dr. Gero.png"
+  },
+  {
+    "id": "frieza_1st_form",
+    "name": "Freezer (1ª forma)",
+    "imagePath": "assets/characters/Frieza (1st form).png"
+  },
+  {
+    "id": "frieza_2nd_form",
+    "name": "Freezer (2ª forma)",
+    "imagePath": "assets/characters/Frieza (2nd form).png"
+  },
+  {
+    "id": "frieza_3rd_form",
+    "name": "Freezer (3ª forma)",
+    "imagePath": "assets/characters/Frieza (3rd form).png"
+  },
+  {
+    "id": "frieza_final_form",
+    "name": "Freezer (Forma final)",
+    "imagePath": "assets/characters/Frieza (final form).png"
+  },
+  {
+    "id": "frieza_full_power",
+    "name": "Freezer (100% de poder)",
+    "imagePath": "assets/characters/Frieza (full power).png"
+  },
+  {
+    "id": "frieza_soldier",
+    "name": "Soldado de Freezer",
+    "imagePath": "assets/characters/Frieza Soldier.png"
+  },
+  {
+    "id": "garlic_jr_01",
+    "name": "Garlic Jr",
+    "imagePath": "assets/characters/Garlic Jr 01.png"
+  },
+  {
+    "id": "garlic_jr_02_super",
+    "name": "Súper Garlic Jr",
+    "imagePath": "assets/characters/Garlic Jr 02 (Super).png"
+  },
+  {
+    "id": "general_tao",
+    "name": "Tao Pai Pai",
+    "imagePath": "assets/characters/General Tao.png"
+  },
+  {
+    "id": "gogeta_01_super_saiyan",
+    "name": "Súper Gogeta",
+    "imagePath": "assets/characters/Gogeta 01 (Super Saiyan).png"
+  },
+  {
+    "id": "gogeta_02_super_saiyan_4",
+    "name": "Gogeta (Super Saiyan 4)",
+    "imagePath": "assets/characters/Gogeta 02 (Super Saiyan 4).png"
+  },
+  {
+    "id": "gohan_ultimate",
+    "name": "Gohan Definitivo",
+    "imagePath": "assets/characters/Gohan (Ultimate).png"
+  },
+  {
+    "id": "gohan_01",
+    "name": "Gohan",
+    "imagePath": "assets/characters/Gohan 01.png"
+  },
+  {
+    "id": "gohan_02_super_saiyan",
+    "name": "Gohan (Super Saiyan)",
+    "imagePath": "assets/characters/Gohan 02 (Super Saiyan).png"
+  },
+  {
+    "id": "gohan_03_super_saiyan_2",
+    "name": "Gohan (Super Saiyan 2)",
+    "imagePath": "assets/characters/Gohan 03 (Super Saiyan 2).png"
+  },
+  {
+    "id": "gohan_04_great_saiyaman",
+    "name": "Gran Saiyaman",
+    "imagePath": "assets/characters/Gohan 04 (Great Saiyaman).png"
+  },
+  {
+    "id": "goku_01",
+    "name": "Goku",
+    "imagePath": "assets/characters/Goku 01.png"
+  },
+  {
+    "id": "goku_02_super_saiyan",
+    "name": "Goku (Super Saiyan)",
+    "imagePath": "assets/characters/Goku 02 (Super Saiyan).png"
+  },
+  {
+    "id": "goku_03_super_saiyan_2",
+    "name": "Goku (Super Saiyan 2)",
+    "imagePath": "assets/characters/Goku 03 (Super Saiyan 2).png"
+  },
+  {
+    "id": "goku_04_super_saiyan_3",
+    "name": "Goku (Super Saiyan 3)",
+    "imagePath": "assets/characters/Goku 04 (Super Saiyan 3).png"
+  },
+  {
+    "id": "goku_05_super_saiyan_4",
+    "name": "Goku (Super Saiyan 4)",
+    "imagePath": "assets/characters/Goku 05 (Super Saiyan 4).png"
+  },
+  {
+    "id": "goten_01",
+    "name": "Goten",
+    "imagePath": "assets/characters/Goten 01.png"
+  },
+  {
+    "id": "goten_02_super_saiyan",
+    "name": "Goten (Super Saiyan)",
+    "imagePath": "assets/characters/Goten 02 (Super Saiyan).png"
+  },
+  {
+    "id": "gotenks_01",
+    "name": "Gotenks",
+    "imagePath": "assets/characters/Gotenks 01.png"
+  },
+  {
+    "id": "gotenks_02_super_saiyan",
+    "name": "Gotenks (Super Saiyan)",
+    "imagePath": "assets/characters/Gotenks 02 (Super Saiyan).png"
+  },
+  {
+    "id": "gotenks_03_super_saiyan_3",
+    "name": "Gotenks (Super Saiyan 3)",
+    "imagePath": "assets/characters/Gotenks 03 (Super Saiyan 3).png"
+  },
+  {
+    "id": "grandpa_gohan",
+    "name": "Abuelo Gohan",
+    "imagePath": "assets/characters/Grandpa Gohan.png"
+  },
+  {
+    "id": "guldo",
+    "name": "Guldo",
+    "imagePath": "assets/characters/Guldo.png"
+  },
+  {
+    "id": "hercule",
+    "name": "Mister Satán",
+    "imagePath": "assets/characters/Hercule.png"
+  },
+  {
+    "id": "hirudegarn",
+    "name": "Hirudegarn",
+    "imagePath": "assets/characters/Hirudegarn.png"
+  },
+  {
+    "id": "janemba_01",
+    "name": "Janemba",
+    "imagePath": "assets/characters/Janemba 01.png"
+  },
+  {
+    "id": "janemba_02_final_form",
+    "name": "Janemba (Forma final)",
+    "imagePath": "assets/characters/Janemba 02 (Final Form).png"
+  },
+  {
+    "id": "jeice",
+    "name": "Jeice",
+    "imagePath": "assets/characters/Jeice.png"
+  },
+  {
+    "id": "kid_buu",
+    "name": "Pequeño Buu",
+    "imagePath": "assets/characters/Kid Buu.png"
+  },
+  {
+    "id": "kid_gohan",
+    "name": "Gohan niño",
+    "imagePath": "assets/characters/Kid Gohan.png"
+  },
+  {
+    "id": "kid_goku_01",
+    "name": "Goku niño",
+    "imagePath": "assets/characters/Kid Goku 01.png"
+  },
+  {
+    "id": "kid_goku_02_great_ape",
+    "name": "Gran mono",
+    "imagePath": "assets/characters/Kid Goku 02 (Great Ape).png"
+  },
+  {
+    "id": "kid_trunks_01",
+    "name": "Trunks niño",
+    "imagePath": "assets/characters/Kid Trunks 01.png"
+  },
+  {
+    "id": "kid_trunks_02_super_saiyan",
+    "name": "Trunks niño (Super Saiyan)",
+    "imagePath": "assets/characters/Kid Trunks 02 (Super Saiyan).png"
+  },
+  {
+    "id": "krillin",
+    "name": "Krillin",
+    "imagePath": "assets/characters/Krillin.png"
+  },
+  {
+    "id": "majin_buu_pure_evil",
+    "name": "Monstruo Buu maldad pura",
+    "imagePath": "assets/characters/Majin Buu (Pure Evil).png"
+  },
+  {
+    "id": "majin_buu",
+    "name": "Monstruo Buu",
+    "imagePath": "assets/characters/Majin Buu.png"
+  },
+  {
+    "id": "master_roshi_01",
+    "name": "Maestro Roshi",
+    "imagePath": "assets/characters/Master Roshi 01.png"
+  },
+  {
+    "id": "master_roshi_02_max_power",
+    "name": "Maestro Roshi (Poder máximo)",
+    "imagePath": "assets/characters/Master Roshi 02 (Max Power).png"
+  },
+  {
+    "id": "mecha_frieza",
+    "name": "Mecha Freezer",
+    "imagePath": "assets/characters/Mecha Frieza.png"
+  },
+  {
+    "id": "meta_cooler",
+    "name": "Metal Cooler",
+    "imagePath": "assets/characters/Meta-Cooler.png"
+  },
+  {
+    "id": "nappa_01",
+    "name": "Nappa",
+    "imagePath": "assets/characters/Nappa 01.png"
+  },
+  {
+    "id": "nappa_02_great_ape",
+    "name": "Gran mono Nappa",
+    "imagePath": "assets/characters/Nappa 02 (Great Ape).png"
+  },
+  {
+    "id": "pan",
+    "name": "Pan",
+    "imagePath": "assets/characters/Pan.png"
+  },
+  {
+    "id": "piccolo",
+    "name": "Piccolo",
+    "imagePath": "assets/characters/Piccolo.png"
+  },
+  {
+    "id": "pikkon",
+    "name": "Pikkon",
+    "imagePath": "assets/characters/Pikkon.png"
+  },
+  {
+    "id": "pilaf_machine_01",
+    "name": "Máquina Pilaf",
+    "imagePath": "assets/characters/Pilaf Machine 01.png"
+  },
+  {
+    "id": "pilaf_machine_02_combined_form",
+    "name": "Máquina Pilaf(Forma combinada)",
+    "imagePath": "assets/characters/Pilaf Machine 02 (Combined Form).png"
+  },
+  {
+    "id": "raditz_01",
+    "name": "Raditz",
+    "imagePath": "assets/characters/Raditz 01.png"
+  },
+  {
+    "id": "raditz_02_great_ape",
+    "name": "Gran mono Raditz",
+    "imagePath": "assets/characters/Raditz 02 (Great Ape).png"
+  },
+  {
+    "id": "recoome",
+    "name": "Recoome",
+    "imagePath": "assets/characters/Recoome.png"
+  },
+  {
+    "id": "saibaman",
+    "name": "Saibaman",
+    "imagePath": "assets/characters/Saibaman.png"
+  },
+  {
+    "id": "salza",
+    "name": "Salza",
+    "imagePath": "assets/characters/Salza.png"
+  },
+  {
+    "id": "slug_01",
+    "name": "Slug",
+    "imagePath": "assets/characters/Slug 01.png"
+  },
+  {
+    "id": "slug_02_giant",
+    "name": "Slug (Gigante)",
+    "imagePath": "assets/characters/Slug 02 (Giant).png"
+  },
+  {
+    "id": "super_17",
+    "name": "Super Nº17",
+    "imagePath": "assets/characters/Super 17.png"
+  },
+  {
+    "id": "super_buu_01",
+    "name": "Super Buu",
+    "imagePath": "assets/characters/Super Buu 01.png"
+  },
+  {
+    "id": "super_buu_02_gotenks_absorbed",
+    "name": "Super Buu (Gotenks absorbido)",
+    "imagePath": "assets/characters/Super Buu 02 (Gotenks Absorbed).png"
+  },
+  {
+    "id": "super_buu_03_gohan_absorbed",
+    "name": "Super Buu (Gohan absorbido)",
+    "imagePath": "assets/characters/Super Buu 03 (Gohan Absorbed).png"
+  },
+  {
+    "id": "supreme_kai_01",
+    "name": "Kaiyoshin",
+    "imagePath": "assets/characters/Supreme Kai 01.png"
+  },
+  {
+    "id": "supreme_kai_02_kibitoshin",
+    "name": "Kibitoshin",
+    "imagePath": "assets/characters/Supreme Kai 02 (Kibitoshin).png"
+  },
+  {
+    "id": "syn_shenron_01",
+    "name": "Shin Shenron",
+    "imagePath": "assets/characters/Syn Shenron 01.png"
+  },
+  {
+    "id": "syn_shenron_02_omega",
+    "name": "Omega Shenron",
+    "imagePath": "assets/characters/Syn Shenron 02 (Omega).png"
+  },
+  {
+    "id": "tapion",
+    "name": "Tapion",
+    "imagePath": "assets/characters/Tapion.png"
+  },
+  {
+    "id": "teen_gohan_01",
+    "name": "Joven Gohan",
+    "imagePath": "assets/characters/Teen Gohan 01.png"
+  },
+  {
+    "id": "teen_gohan_02_super_saiyan",
+    "name": "Joven Gohan (Super Saiyan)",
+    "imagePath": "assets/characters/Teen Gohan 02 (Super Saiyan).png"
+  },
+  {
+    "id": "teen_gohan_03_super_saiyan_2",
+    "name": "Joven Gohan (Super Saiyan 2)",
+    "imagePath": "assets/characters/Teen Gohan 03 (Super Saiyan 2).png"
+  },
+  {
+    "id": "tien",
+    "name": "Tenshinhan",
+    "imagePath": "assets/characters/Tien.png"
+  },
+  {
+    "id": "trunks_sword_01",
+    "name": "Trunks (Espada)",
+    "imagePath": "assets/characters/Trunks (Sword) 01.png"
+  },
+  {
+    "id": "trunks_sword_02_super_saiyan",
+    "name": "Trunks (Espada) (Super Saiyan)",
+    "imagePath": "assets/characters/Trunks (Sword) 02 (Super Saiyan).png"
+  },
+  {
+    "id": "trunks_01",
+    "name": "Trunks",
+    "imagePath": "assets/characters/Trunks 01.png"
+  },
+  {
+    "id": "trunks_02_super_saiyan",
+    "name": "Trunks (Super Saiyan)",
+    "imagePath": "assets/characters/Trunks 02 (Super Saiyan).png"
+  },
+  {
+    "id": "trunks_03_super_trunks",
+    "name": "Súper Trunks",
+    "imagePath": "assets/characters/Trunks 03 (Super Trunks).png"
+  },
+  {
+    "id": "turles_01",
+    "name": "Turles",
+    "imagePath": "assets/characters/Turles 01.png"
+  },
+  {
+    "id": "turles_02_great_ape",
+    "name": "Gran mono Turles",
+    "imagePath": "assets/characters/Turles 02 (Great Ape).png"
+  },
+  {
+    "id": "uub_01",
+    "name": "Uub",
+    "imagePath": "assets/characters/Uub 01.png"
+  },
+  {
+    "id": "uub_02_majuub",
+    "name": "Majuub",
+    "imagePath": "assets/characters/Uub 02 (Majuub).png"
+  },
+  {
+    "id": "vegeta_scouter_01",
+    "name": "Vegeta (con Explorador)",
+    "imagePath": "assets/characters/Vegeta (Scouter) 01.png"
+  },
+  {
+    "id": "vegeta_scouter_02_great_ape",
+    "name": "Gran mono Vegeta",
+    "imagePath": "assets/characters/Vegeta (Scouter) 02 (Great Ape).png"
+  },
+  {
+    "id": "vegeta_second_form_01",
+    "name": "Vegeta 2ª forma",
+    "imagePath": "assets/characters/Vegeta (second form) 01.png"
+  },
+  {
+    "id": "vegeta_second_form_02_super_saiyan",
+    "name": "Vegeta 2ª forma (Super Saiyan)",
+    "imagePath": "assets/characters/Vegeta (second form) 02 (Super Saiyan).png"
+  },
+  {
+    "id": "vegeta_second_form_03_super_saiyan_2",
+    "name": "Vegeta 2ª forma (Super Saiyan 2)",
+    "imagePath": "assets/characters/Vegeta (second form) 03 (Super Saiyan 2).png"
+  },
+  {
+    "id": "vegeta_second_form_04_majin",
+    "name": "Vegeta 2ª forma (Monstruo)",
+    "imagePath": "assets/characters/Vegeta (second form) 04 (Majin).png"
+  },
+  {
+    "id": "vegeta_second_form_05_super_saiyan_4",
+    "name": "Vegeta 2ª forma (Super Saiyan 4)",
+    "imagePath": "assets/characters/Vegeta (second form) 05 (Super Saiyan 4).png"
+  },
+  {
+    "id": "vegeta_01",
+    "name": "Vegeta",
+    "imagePath": "assets/characters/Vegeta 01.png"
+  },
+  {
+    "id": "vegeta_02_super_saiyan",
+    "name": "Vegeta (Super Saiyan)",
+    "imagePath": "assets/characters/Vegeta 02 (Super Saiyan).png"
+  },
+  {
+    "id": "vegeta_03_super_vegeta",
+    "name": "Súper Vegeta",
+    "imagePath": "assets/characters/Vegeta 03 (Super Vegeta).png"
+  },
+  {
+    "id": "vegito_01",
+    "name": "Vegetto",
+    "imagePath": "assets/characters/Vegito 01.png"
+  },
+  {
+    "id": "vegito_02_super_saiyan",
+    "name": "Súper Vegetto",
+    "imagePath": "assets/characters/Vegito 02 (Super Saiyan).png"
+  },
+  {
+    "id": "videl_01",
+    "name": "Videl",
+    "imagePath": "assets/characters/Videl 01.png"
+  },
+  {
+    "id": "videl_02_great_saiyaman_2",
+    "name": "Gran Saiyaman 2",
+    "imagePath": "assets/characters/Videl 02 (Great Saiyaman 2).png"
+  },
+  {
+    "id": "yajirobe",
+    "name": "Yajirobe",
+    "imagePath": "assets/characters/Yajirobe.png"
+  },
+  {
+    "id": "yamcha",
+    "name": "Yamcha",
+    "imagePath": "assets/characters/Yamcha.png"
+  },
+  {
+    "id": "zangya",
+    "name": "Zangya",
+    "imagePath": "assets/characters/Zangya.png"
+  },
+  {
+    "id": "zarbon_01",
+    "name": "Zarbon",
+    "imagePath": "assets/characters/Zarbon 01.png"
+  },
+  {
+    "id": "zarbon_02_post_transformation",
+    "name": "Zarbon (Transformado)",
+    "imagePath": "assets/characters/Zarbon 02 (Post-Transformation).png"
+  }
+]

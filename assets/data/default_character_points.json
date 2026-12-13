@@ -1,0 +1,542 @@
+[
+  {
+    "characterId": "android_13_01",
+    "points": 4
+  },
+  {
+    "characterId": "android_13_02_fusion",
+    "points": 3
+  },
+  {
+    "characterId": "android_16",
+    "points": 7
+  },
+  {
+    "characterId": "android_17",
+    "points": 6
+  },
+  {
+    "characterId": "android_18",
+    "points": 6
+  },
+  {
+    "characterId": "android_19",
+    "points": 5
+  },
+  {
+    "characterId": "appule",
+    "points": 4
+  },
+  {
+    "characterId": "baby_01_vegeta",
+    "points": 11
+  },
+  {
+    "characterId": "baby_02_super_baby_1",
+    "points": 4
+  },
+  {
+    "characterId": "baby_03_super_baby_2",
+    "points": 12
+  },
+  {
+    "characterId": "baby_04_great_ape",
+    "points": 9
+  },
+  {
+    "characterId": "bardock_01",
+    "points": 3
+  },
+  {
+    "characterId": "bardock_02_great_ape",
+    "points": 3
+  },
+  {
+    "characterId": "bojack_01",
+    "points": 4
+  },
+  {
+    "characterId": "bojack_02_full_power",
+    "points": 6
+  },
+  {
+    "characterId": "broly_01",
+    "points": 6
+  },
+  {
+    "characterId": "broly_02_super_saiyan",
+    "points": 11
+  },
+  {
+    "characterId": "broly_03_legendary_super_saiyan",
+    "points": 12
+  },
+  {
+    "characterId": "burter",
+    "points": 3
+  },
+  {
+    "characterId": "captain_ginyu",
+    "points": 11
+  },
+  {
+    "characterId": "cell_1st_form",
+    "points": 6
+  },
+  {
+    "characterId": "cell_2nd_form",
+    "points": 11
+  },
+  {
+    "characterId": "cell_perfect_form",
+    "points": 9
+  },
+  {
+    "characterId": "cell_perfect",
+    "points": 6
+  },
+  {
+    "characterId": "cell_jr",
+    "points": 10
+  },
+  {
+    "characterId": "chiaotzu",
+    "points": 12
+  },
+  {
+    "characterId": "cooler_01",
+    "points": 7
+  },
+  {
+    "characterId": "cooler_02_final_form",
+    "points": 3
+  },
+  {
+    "characterId": "cui",
+    "points": 5
+  },
+  {
+    "characterId": "cyborg_tao",
+    "points": 9
+  },
+  {
+    "characterId": "demon_king_dabura",
+    "points": 8
+  },
+  {
+    "characterId": "demon_king_piccolo",
+    "points": 7
+  },
+  {
+    "characterId": "dodoria",
+    "points": 5
+  },
+  {
+    "characterId": "dr_gero",
+    "points": 6
+  },
+  {
+    "characterId": "frieza_1st_form",
+    "points": 8
+  },
+  {
+    "characterId": "frieza_2nd_form",
+    "points": 4
+  },
+  {
+    "characterId": "frieza_3rd_form",
+    "points": 4
+  },
+  {
+    "characterId": "frieza_final_form",
+    "points": 9
+  },
+  {
+    "characterId": "frieza_full_power",
+    "points": 4
+  },
+  {
+    "characterId": "frieza_soldier",
+    "points": 8
+  },
+  {
+    "characterId": "garlic_jr_01",
+    "points": 8
+  },
+  {
+    "characterId": "garlic_jr_02_super",
+    "points": 12
+  },
+  {
+    "characterId": "general_tao",
+    "points": 7
+  },
+  {
+    "characterId": "gogeta_01_super_saiyan",
+    "points": 3
+  },
+  {
+    "characterId": "gogeta_02_super_saiyan_4",
+    "points": 10
+  },
+  {
+    "characterId": "gohan_ultimate",
+    "points": 11
+  },
+  {
+    "characterId": "gohan_01",
+    "points": 4
+  },
+  {
+    "characterId": "gohan_02_super_saiyan",
+    "points": 9
+  },
+  {
+    "characterId": "gohan_03_super_saiyan_2",
+    "points": 4
+  },
+  {
+    "characterId": "gohan_04_great_saiyaman",
+    "points": 11
+  },
+  {
+    "characterId": "goku_01",
+    "points": 7
+  },
+  {
+    "characterId": "goku_02_super_saiyan",
+    "points": 12
+  },
+  {
+    "characterId": "goku_03_super_saiyan_2",
+    "points": 8
+  },
+  {
+    "characterId": "goku_04_super_saiyan_3",
+    "points": 12
+  },
+  {
+    "characterId": "goku_05_super_saiyan_4",
+    "points": 6
+  },
+  {
+    "characterId": "goten_01",
+    "points": 4
+  },
+  {
+    "characterId": "goten_02_super_saiyan",
+    "points": 3
+  },
+  {
+    "characterId": "gotenks_01",
+    "points": 6
+  },
+  {
+    "characterId": "gotenks_02_super_saiyan",
+    "points": 7
+  },
+  {
+    "characterId": "gotenks_03_super_saiyan_3",
+    "points": 4
+  },
+  {
+    "characterId": "grandpa_gohan",
+    "points": 6
+  },
+  {
+    "characterId": "guldo",
+    "points": 4
+  },
+  {
+    "characterId": "hercule",
+    "points": 9
+  },
+  {
+    "characterId": "hirudegarn",
+    "points": 7
+  },
+  {
+    "characterId": "janemba_01",
+    "points": 10
+  },
+  {
+    "characterId": "janemba_02_final_form",
+    "points": 8
+  },
+  {
+    "characterId": "jeice",
+    "points": 5
+  },
+  {
+    "characterId": "kid_buu",
+    "points": 8
+  },
+  {
+    "characterId": "kid_gohan",
+    "points": 8
+  },
+  {
+    "characterId": "kid_goku_01",
+    "points": 6
+  },
+  {
+    "characterId": "kid_goku_02_great_ape",
+    "points": 7
+  },
+  {
+    "characterId": "kid_trunks_01",
+    "points": 4
+  },
+  {
+    "characterId": "kid_trunks_02_super_saiyan",
+    "points": 12
+  },
+  {
+    "characterId": "krillin",
+    "points": 5
+  },
+  {
+    "characterId": "majin_buu_pure_evil",
+    "points": 11
+  },
+  {
+    "characterId": "majin_buu",
+    "points": 6
+  },
+  {
+    "characterId": "master_roshi_01",
+    "points": 5
+  },
+  {
+    "characterId": "master_roshi_02_max_power",
+    "points": 10
+  },
+  {
+    "characterId": "mecha_frieza",
+    "points": 9
+  },
+  {
+    "characterId": "meta_cooler",
+    "points": 7
+  },
+  {
+    "characterId": "nappa_01",
+    "points": 11
+  },
+  {
+    "characterId": "nappa_02_great_ape",
+    "points": 6
+  },
+  {
+    "characterId": "pan",
+    "points": 8
+  },
+  {
+    "characterId": "piccolo",
+    "points": 3
+  },
+  {
+    "characterId": "pikkon",
+    "points": 6
+  },
+  {
+    "characterId": "pilaf_machine_01",
+    "points": 3
+  },
+  {
+    "characterId": "pilaf_machine_02_combined_form",
+    "points": 8
+  },
+  {
+    "characterId": "raditz_01",
+    "points": 9
+  },
+  {
+    "characterId": "raditz_02_great_ape",
+    "points": 7
+  },
+  {
+    "characterId": "recoome",
+    "points": 4
+  },
+  {
+    "characterId": "saibaman",
+    "points": 6
+  },
+  {
+    "characterId": "salza",
+    "points": 12
+  },
+  {
+    "characterId": "slug_01",
+    "points": 8
+  },
+  {
+    "characterId": "slug_02_giant",
+    "points": 6
+  },
+  {
+    "characterId": "super_17",
+    "points": 10
+  },
+  {
+    "characterId": "super_buu_01",
+    "points": 9
+  },
+  {
+    "characterId": "super_buu_02_gotenks_absorbed",
+    "points": 10
+  },
+  {
+    "characterId": "super_buu_03_gohan_absorbed",
+    "points": 5
+  },
+  {
+    "characterId": "supreme_kai_01",
+    "points": 7
+  },
+  {
+    "characterId": "supreme_kai_02_kibitoshin",
+    "points": 5
+  },
+  {
+    "characterId": "syn_shenron_01",
+    "points": 6
+  },
+  {
+    "characterId": "syn_shenron_02_omega",
+    "points": 11
+  },
+  {
+    "characterId": "tapion",
+    "points": 11
+  },
+  {
+    "characterId": "teen_gohan_01",
+    "points": 7
+  },
+  {
+    "characterId": "teen_gohan_02_super_saiyan",
+    "points": 12
+  },
+  {
+    "characterId": "teen_gohan_03_super_saiyan_2",
+    "points": 9
+  },
+  {
+    "characterId": "tien",
+    "points": 12
+  },
+  {
+    "characterId": "trunks_sword_01",
+    "points": 9
+  },
+  {
+    "characterId": "trunks_sword_02_super_saiyan",
+    "points": 8
+  },
+  {
+    "characterId": "trunks_01",
+    "points": 6
+  },
+  {
+    "characterId": "trunks_02_super_saiyan",
+    "points": 5
+  },
+  {
+    "characterId": "trunks_03_super_trunks",
+    "points": 11
+  },
+  {
+    "characterId": "turles_01",
+    "points": 10
+  },
+  {
+    "characterId": "turles_02_great_ape",
+    "points": 4
+  },
+  {
+    "characterId": "uub_01",
+    "points": 3
+  },
+  {
+    "characterId": "uub_02_majuub",
+    "points": 4
+  },
+  {
+    "characterId": "vegeta_scouter_01",
+    "points": 5
+  },
+  {
+    "characterId": "vegeta_scouter_02_great_ape",
+    "points": 5
+  },
+  {
+    "characterId": "vegeta_second_form_01",
+    "points": 9
+  },
+  {
+    "characterId": "vegeta_second_form_02_super_saiyan",
+    "points": 12
+  },
+  {
+    "characterId": "vegeta_second_form_03_super_saiyan_2",
+    "points": 4
+  },
+  {
+    "characterId": "vegeta_second_form_04_majin",
+    "points": 9
+  },
+  {
+    "characterId": "vegeta_second_form_05_super_saiyan_4",
+    "points": 9
+  },
+  {
+    "characterId": "vegeta_01",
+    "points": 12
+  },
+  {
+    "characterId": "vegeta_02_super_saiyan",
+    "points": 10
+  },
+  {
+    "characterId": "vegeta_03_super_vegeta",
+    "points": 11
+  },
+  {
+    "characterId": "vegito_01",
+    "points": 7
+  },
+  {
+    "characterId": "vegito_02_super_saiyan",
+    "points": 11
+  },
+  {
+    "characterId": "videl_01",
+    "points": 3
+  },
+  {
+    "characterId": "videl_02_great_saiyaman_2",
+    "points": 4
+  },
+  {
+    "characterId": "yajirobe",
+    "points": 11
+  },
+  {
+    "characterId": "yamcha",
+    "points": 7
+  },
+  {
+    "characterId": "zangya",
+    "points": 8
+  },
+  {
+    "characterId": "zarbon_01",
+    "points": 4
+  },
+  {
+    "characterId": "zarbon_02_post_transformation",
+    "points": 7
+  }
+]
